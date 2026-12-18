@@ -11,7 +11,7 @@ public class MyBST<E extends Comparable<E>> {
 		root = null;
 	}
 	
-
+	//binary node
 	public BinaryNode<E> getRoot() {
 		return root;
 	}
