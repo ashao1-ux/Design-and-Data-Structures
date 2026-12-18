@@ -10,6 +10,7 @@ public class MyBST<E extends Comparable<E>> {
 	public MyBST() {
 		root = null;
 	}
+	
 
 	public BinaryNode<E> getRoot() {
 		return root;
